@@ -1,0 +1,1 @@
+When adding or changing a user-facing feature, update the matching feature list in OperatorHelp.cs in the same change. Use the visible control names, give the steps and expected result, and distinguish radio transmission from local tests.

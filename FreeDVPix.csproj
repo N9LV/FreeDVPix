@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><PlatformTarget>x64</PlatformTarget><AssemblyName>FreeDVPix</AssemblyName><Product>FreeDVPix</Product><Version>1.104.0</Version><InformationalVersion>1.104</InformationalVersion><IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion><RootNamespace>FreeDVPix</RootNamespace></PropertyGroup>
+<ItemGroup><Reference Include="NAudio.Core"><HintPath>lib/NAudio.Core.dll</HintPath></Reference><Reference Include="NAudio.Wasapi"><HintPath>lib/NAudio.Wasapi.dll</HintPath></Reference></ItemGroup>
+<ItemGroup><Compile Remove="pdf-renderer/**/*.cs" /><EmbeddedResource Include="native/*.dll;native/FtpTransfer.exe;native/PdfPreview.exe" LogicalName="%(Filename)%(Extension)" /></ItemGroup></Project>
+
+
+
